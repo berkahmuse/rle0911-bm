@@ -48,3 +48,11 @@ Output file `/output/data.out`:
 
 Each maximal run of the same letter becomes `<count><letter>`, the space
 between the runs is kept as-is, and the final newline is preserved.
+
+## Notes
+
+- Input is expected to end with a newline, which flushes the final run.
+- Separators (spaces, newlines, other non-letters) are preserved verbatim
+  and are never run-length counted.
+- Counts are written as full decimal numbers (e.g. a run of twelve `A`s
+  becomes `12A`).
